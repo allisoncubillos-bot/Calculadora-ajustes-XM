@@ -1,0 +1,13 @@
+{
+  "_comentario": "Ruta base de insumos. Usa {year} (4 digitos) y {month} (2 digitos). Cambia esta ruta UNA sola vez aqui.",
+  "base_input_path": "C:/Users/User/Documents/Insumos tarifas/{year}/{month}/Ajustes",
+
+  "_comentario_output": "Carpeta donde se guardan los Excel generados. Se crea si no existe.",
+  "default_output_dir": "C:/Users/User/projects/asic-ajustes/output",
+
+  "_comentario_pattern": "Nombre del archivo de salida. Placeholders disponibles: {year}, {month}, {month_name}, {timestamp}",
+  "output_filename_pattern": "Calculadora_Ajustes_{year}-{month}_{month_name}.xlsx",
+
+  "agente": "BIAC",
+  "razon_social": "BIA Energy"
+}
